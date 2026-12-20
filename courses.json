@@ -1,6 +1,36 @@
 {
   "version": 1,
   "courses": [
+        {
+      "id": "budget-101",
+      "title": "Saving and Budgeting",
+      "description": "Build the money habits that make investing possible.",
+      "level": "Beginner",
+      "icon": "bulb",
+      "color": "purple",
+      "lessons": [
+        {
+          "title": "Pay yourself first",
+          "content": "Before you spend, set aside a small part of every amount you receive. Even a small amount saved regularly grows into a strong habit.\n\nSavings give you the money you can later invest."
+        },
+        {
+          "title": "Needs and wants",
+          "content": "Needs are things you must have, like food, rent, and school fees. Wants are nice to have, like games or new clothes.\n\nPay for your needs first, then decide how much of what is left goes to wants and how much goes to savings."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What does paying yourself first mean?",
+          "options": ["Spending first and saving what is left", "Saving a part of your money before spending", "Never saving"],
+          "answer": 1
+        },
+        {
+          "question": "Which of these is a need?",
+          "options": ["Food", "A new game", "A fashion item"],
+          "answer": 0
+        }
+      ]
+    },
     {
       "id": "stocks-101",
       "title": "Stock Market Basics",
