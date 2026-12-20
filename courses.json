@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "courses": [
+    {
+      "id": "stocks-101",
+      "title": "Stock Market Basics",
+      "description": "Learn what stocks are, why prices move, and how to place your first trade.",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "title": "What is a stock?",
+          "content": "A stock is a small piece of ownership in a company. When you buy one share, you own a tiny part of that business.\n\nCompanies sell shares to raise money to grow. Investors buy them hoping the company will become more valuable over time."
+        },
+        {
+          "title": "Why do prices move?",
+          "content": "Prices move because of supply and demand. When more people want to buy a stock than sell it, the price goes up. When more people want to sell, the price goes down.\n\nNews, company results, and the mood of the market all change what people are willing to pay."
+        },
+        {
+          "title": "Buying and selling",
+          "content": "To buy a stock you place a buy order and pay the current price for each share. To sell, you place a sell order and receive the current price.\n\nYour profit or loss is the difference between the price you sold at and the price you paid. Try this in the Live tab with virtual money before using real money."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What does owning one share mean?",
+          "options": ["You lend money to the company", "You own a small part of the company", "You work for the company"],
+          "answer": 1
+        },
+        {
+          "question": "What usually makes a stock price go up?",
+          "options": ["More sellers than buyers", "More buyers than sellers", "The market closing"],
+          "answer": 1
+        },
+        {
+          "question": "How do you calculate profit on a trade?",
+          "options": ["Sell price minus buy price", "Buy price plus sell price", "Only the buy price"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "assets-101",
+      "title": "Gold, Silver and Crypto",
+      "description": "Understand different kinds of investments beyond stocks.",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "title": "Gold and silver",
+          "content": "Gold and silver are metals people have valued for thousands of years. Many investors hold them to protect their money when the prices of other things fall.\n\nGold is usually steadier. Silver moves more, because it is also used in industry."
+        },
+        {
+          "title": "What is crypto?",
+          "content": "Cryptocurrency is digital money that is not controlled by a bank or government. Bitcoin and Ethereum are the best known.\n\nCrypto prices can swing a lot in a single day, so it is higher risk than most other investments."
+        },
+        {
+          "title": "Buying a fraction",
+          "content": "You do not need to buy a whole coin or a whole bar. Many platforms let you buy a fraction, like 0.01 Bitcoin.\n\nThis lets you start with a small amount and learn without risking much."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Which of these is usually steadier?",
+          "options": ["Dogecoin", "Gold", "They are identical"],
+          "answer": 1
+        },
+        {
+          "question": "Why is crypto considered higher risk?",
+          "options": ["Prices can swing a lot", "It is always free", "It never changes"],
+          "answer": 0
+        },
+        {
+          "question": "Can you buy part of a coin?",
+          "options": ["No, only whole coins", "Only on weekends", "Yes, a fraction"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "risk-101",
+      "title": "Risk and Diversification",
+      "description": "Learn how to protect your money by spreading it across different investments.",
+      "level": "Beginner",
+      "lessons": [
+        {
+          "title": "What is risk?",
+          "content": "Risk is the chance that an investment loses value. Every investment has some risk, and a higher possible reward usually comes with higher risk.\n\nThe goal is not to avoid risk completely, but to take only the amount you can handle."
+        },
+        {
+          "title": "Do not put all eggs in one basket",
+          "content": "Diversification means spreading your money across different investments, like stocks, gold, and crypto.\n\nIf one investment falls, the others may hold steady or rise, so your total loss is smaller."
+        },
+        {
+          "title": "Invest only what you can afford",
+          "content": "Never invest money you need for food, rent, or school fees. Prices can fall and stay low for a long time.\n\nPractice with virtual money first, learn from your mistakes, and start with small amounts when you invest for real."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What does diversification mean?",
+          "options": ["Buying only one stock", "Selling everything", "Spreading money across different investments"],
+          "answer": 2
+        },
+        {
+          "question": "Which money is safe to invest?",
+          "options": ["Rent money", "Money you can afford to lose", "School fee money"],
+          "answer": 1
+        },
+        {
+          "question": "A higher possible reward usually comes with...",
+          "options": ["No risk", "Guaranteed profit", "Higher risk"],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
